@@ -1,13 +1,12 @@
 cff-version: 1.2.0
 message: "If you use or cite this polemical compendium, please cite it as below."
-type: report
 title: "Debating the Foundations of Carrier-Free Onto-Information: Twenty-Four Objections and Replies"
 authors:
   - family-names: "Pankratov"
     given-names: "Anatoly"
     orcid: "https://orcid.org"
     affiliation: "Independent Researcher, Moscow, Russia"
-year: 2026
+date-released: "2026-12-09"
 keywords:
   - "Carrier-Free Onto-Information"
   - "Objections and Replies"
