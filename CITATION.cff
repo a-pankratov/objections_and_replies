@@ -16,3 +16,14 @@ keywords:
   - "Non-Forceful Causation"
 license: "CC-BY-4.0"
 repository-code: "https://github.com"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Pankratov"
+      given-names: "Anatoly"
+      orcid: "https://orcid.org"
+  title: "Debating the Foundations of Carrier-Free Onto-Information: Twenty-Four Objections and Replies"
+  year: 2026
+  doi: "10.5281/zenodo.24989027"
+  publisher:
+    name: "Zenodo"
