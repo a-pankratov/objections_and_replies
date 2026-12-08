@@ -1,0 +1,58 @@
+{
+  "title": "Debating the Foundations of Carrier-Free Onto-Information: Twenty-Four Objections and Replies",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p><strong>English:</strong> This preprint provides a systematic polemical and methodological compendium (<em>Objections and Replies</em>) for the research programme on the <strong>Theory of Carrier-Free Onto-Information (OI)</strong>. Organized in the classical tradition of foundational metaphysics, it addresses and resolves twenty-four critical objections spanning analytical metaphysics, quantum foundations, algorithmic information theory (Kolmogorov complexity / MDL), philosophy of mind (Landauer's limit, the hard problem, mental causation, IIT, Orch-OR), differential geometry of &eacute;tale spaces and gauge connections, and sheaf macrosociology.</p><p><strong>Русский:</strong> Настоящий препринт представляет собой систематический полемический и методологический компендиум (<em>Objections and Replies</em>) к исследовательской программе <strong>Теории бессубстратной онто-информации (OI)</strong>. Документ аккумулирует и последовательно разрешает двадцать четыре острых критических контраргумента со стороны аналитической метафизики, оснований квантовой механики, алгоритмической теории информации, философии сознания, геометрии расслоенных пространств и пучковой макросоциологии.</p>",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "keywords": [
+    "Carrier-Free Onto-Information",
+    "Objections and Replies",
+    "Ontic Structural Realism",
+    "Sheaf Theory",
+    "Cech Cohomology",
+    "Landauer's Principle",
+    "Non-Forceful Causation",
+    "Mental Causation",
+    "Sheaf Macrosociology"
+  ],
+  "language": "rus",
+  "license": "CC-BY-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24891738",
+      "relation": "isPartOf",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24807938",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24849504",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24852725",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24873129",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
