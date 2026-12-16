@@ -23,7 +23,7 @@ This repository hosts the LaTeX source and compiled PDF of the systematic polemi
 ## Repository Structure / Структура репозитория
 
 * `objections_and_replies_ru.tex` — LaTeX source file (Russian edition).
-* `Pankratov_2026_Carrier_Free_OI_Objections_and_Replies_RU.pdf` — Compiled preprint PDF.
+* `objections_and_replies_ru.pdf` — Compiled preprint PDF.
 * `.zenodo.json` — Structured metadata for automatic Zenodo indexing and cross-linking.
 * `CITATION.cff` — Machine-readable citation metadata.
 
